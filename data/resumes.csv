@@ -1,0 +1,13 @@
+resume_id,skills,experience,education,projects
+R001,"Python, SQL, Pandas, Machine Learning",1.5,"B.Tech CSE","Expense Analytics, Chatbot"
+R002,"Java, SQL, Data Structures, OOPs",2,"B.Tech IT","Student Management System"
+R003,"Python, Power BI, Excel, Statistics",1,"B.Tech Data Science","Sales Dashboard, Data Cleaning"
+R004,"Python, SQL, Tableau, Data Analysis",1.2,"B.Tech CSE","E-commerce Analytics"
+R005,"HTML, CSS, JavaScript, React",1,"B.Tech CSE","Portfolio Website"
+R006,"Python, NLP, Machine Learning, Flask",2,"B.Tech AI","Resume Matcher, Sentiment Analysis"
+R007,"SQL, Excel, Power BI, Business Analysis",2.5,"BBA Analytics","Market Trend Analysis"
+R008,"Python, Deep Learning, TensorFlow, OpenCV",1.8,"B.Tech AI","Face Recognition System"
+R009,"Python, R, Statistics, Data Visualization",2,"B.Sc Data Science","Healthcare Data Analysis"
+R010,"C++, Data Structures, Algorithms",1.5,"B.Tech CSE","Competitive Coding Platform"
+R011,"Python, SQL, Pandas, Seaborn",0.8,"B.Tech CSE","Student Performance Analysis"
+R012,"Python, Spark, Big Data, Hadoop",2.2,"B.Tech Data Engineering","Log Analytics System"

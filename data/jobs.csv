@@ -1,0 +1,11 @@
+job_id,job_title,required_skills,experience_required
+J101,"Data Analyst","Python, SQL, Power BI, Statistics",1
+J102,"Junior Data Scientist","Python, Machine Learning, Statistics",1.5
+J103,"Business Analyst","Excel, SQL, Power BI, Business Analysis",2
+J104,"Software Developer","Java, Data Structures, OOPs",1
+J105,"Frontend Developer","HTML, CSS, JavaScript, React",1
+J106,"AI Engineer","Python, Deep Learning, TensorFlow",2
+J107,"Data Visualization Analyst","Tableau, Power BI, SQL",1.5
+J108,"NLP Engineer","Python, NLP, Machine Learning",2
+J109,"Big Data Analyst","Spark, Hadoop, Python",2
+J110,"Entry-Level Data Analyst","Python, Excel, SQL",0
